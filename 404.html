@@ -1,60 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050811">
     <title>Page Not Found | Antony Benny SEO</title>
     <meta name="robots" content="noindex, follow">
     <meta name="description" content="This page could not be found. Return to the homepage or browse SEO guides by Antony Benny, SEO consultant in Thrissur, Kerala.">
 
-    <!-- Bootstrap CSS -->
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts, icons & styles -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css"></noscript>
     <link rel="stylesheet" href="/assets/css/main.css">
 </head>
 <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand fs-4" href="/">Antony<span class="text-accent">Benny</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+<!-- layout:header none -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="shell">
+            <a class="brand" href="/" aria-label="Antony Benny, SEO Expert in Kerala: home">
+                <span class="brand-mark" aria-hidden="true">AB</span>
+                <span class="brand-name">Antony<span>Benny</span></span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span></span><span></span><span></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/blog.html">Blog</a></li>
-                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <a href="/contact.html" class="btn btn-contact">Contact Me</a>
+            <nav class="nav" id="site-nav" aria-label="Main">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="/">Home</a></li>
+                    <li><a class="nav-link" href="/about.html">About</a></li>
+                    <li class="has-dropdown">
+                        <button class="nav-link" type="button" aria-expanded="false" aria-controls="services-menu">Services <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+                        <ul class="dropdown" id="services-menu">
+                        <li><a href="/services/technical-seo-services-kerala.html"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span>Technical SEO<small>Crawling, indexing, speed &amp; schema</small></span></a></li>
+                        <li><a href="/services/local-seo-services-kerala.html"><i class="bi bi-geo-alt" aria-hidden="true"></i><span>Local SEO<small>Google Maps &amp; the Local Pack</small></span></a></li>
+                        <li><a href="/services/on-page-seo-services-kerala.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span>On-Page SEO<small>Content, titles &amp; internal links</small></span></a></li>
+                        <li><a href="/services/off-page-seo-services-kerala.html"><i class="bi bi-link-45deg" aria-hidden="true"></i><span>Off-Page SEO<small>Authority &amp; link building</small></span></a></li>
+                            <li><a href="/#services"><i class="bi bi-grid" aria-hidden="true"></i><span>All services<small>SEO, AEO, GEO &amp; consulting</small></span></a></li>
+                        </ul>
                     </li>
+                    <li><a class="nav-link" href="/#work">Portfolio</a></li>
+                    <li><a class="nav-link" href="/blog.html">Blog</a></li>
+                    <li><a class="nav-link" href="/contact.html">Contact</a></li>
                 </ul>
+                <div class="nav-cta">
+                    <a href="/contact.html" class="button button--primary button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+<!-- /layout:header -->
+
+    <main id="main" class="dark-band error-page">
+        <div class="shell center" style="padding-top:var(--header-h)">
+            <p class="error-code text-gradient" aria-hidden="true">404</p>
+            <h1 style="font-size:clamp(2rem,4vw,3rem)">Page not found</h1>
+            <p class="lead" style="max-width:520px;margin:0 auto 2.25rem;color:var(--on-dark-2)">The page you're looking for doesn't exist or may have moved. Let's get you back on track.</p>
+            <div class="button-row" style="justify-content:center">
+                <a href="/" class="button button--primary">Back to Homepage <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a href="/blog.html" class="button button--ghost">Browse the Blog</a>
+            </div>
+            <ul class="chip-list" style="justify-content:center;margin-top:2.5rem">
+                <li><a class="chip chip--dark" href="/about.html">About</a></li>
+                <li><a class="chip chip--dark" href="/#services">Services</a></li>
+                <li><a class="chip chip--dark" href="/seo-expert-in-thrissur.html">SEO Expert in Thrissur</a></li>
+                <li><a class="chip chip--dark" href="/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </main>
+
+<!-- layout:footer -->
+    <footer class="site-footer">
+        <div class="shell">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="/" aria-label="Antony Benny: home">
+                        <span class="brand-mark" aria-hidden="true">AB</span>
+                        <span class="brand-name">Antony<span>Benny</span></span>
+                    </a>
+                    <p>SEO Expert in Kerala and Co-Founder &amp; SEO Lead of Bamboost LLP, helping businesses grow through ethical, data-driven SEO, AEO and GEO. Based in Thrissur, working with clients across India and beyond.</p>
+                    <div class="socials">
+                        <a href="https://www.linkedin.com/in/antonybenny/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/@antony_benny" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/antonybenny_seo/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/share/1GVBX9SvyV/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <p class="footer-title">Explore</p>
+                    <ul class="footer-links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/#work">Portfolio</a></li>
+                        <li><a href="/blog.html">Blog</a></li>
+                        <li><a href="/seo-expert-in-thrissur.html">SEO Expert in Thrissur</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-title">Services</p>
+                    <ul class="footer-links">
+                        <li><a href="/services/technical-seo-services-kerala.html">Technical SEO</a></li>
+                        <li><a href="/services/local-seo-services-kerala.html">Local SEO</a></li>
+                        <li><a href="/services/on-page-seo-services-kerala.html">On-Page SEO</a></li>
+                        <li><a href="/services/off-page-seo-services-kerala.html">Off-Page SEO</a></li>
+                        <li><a href="/blogs/geneative-engine-optimization.html">AEO &amp; GEO</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-title">Contact</p>
+                    <ul class="footer-links">
+                        <li><a href="mailto:antonybennyseo@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i> antonybennyseo@gmail.com</a></li>
+                        <li><a href="tel:+918086374912"><i class="bi bi-telephone" aria-hidden="true"></i> +91 80863 74912</a></li>
+                        <li><a href="https://wa.me/918086374912" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Thrissur%2C+Kerala" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span data-year>2026</span> Antony Benny. All rights reserved.</p>
+                <nav aria-label="Legal">
+                    <a href="/privacy-policy.html">Privacy Policy</a>
+                    <a href="/terms-and-conditions.html">Terms of Service</a>
+                </nav>
             </div>
         </div>
-    </nav>
+    </footer>
+    <a class="wa-float" href="https://wa.me/918086374912" target="_blank" rel="noopener" aria-label="Chat with Antony Benny on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+<!-- /layout:footer -->
 
-    <section class="d-flex align-items-center" style="min-height: 100vh; padding-top: 100px;">
-        <div class="container text-center">
-            <div class="text-accent fw-bold mb-3" style="font-size: 6rem; line-height: 1;">404</div>
-            <h1 class="display-5 fw-bold text-white mb-3">Page Not Found</h1>
-            <p class="section-subtitle mx-auto mb-5" style="max-width: 500px;">The page you're looking for doesn't exist or may have moved. Let's get you back on track.</p>
-            <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
-                <a href="/" class="btn btn-hero-primary d-inline-flex align-items-center justify-content-center text-decoration-none">
-                    Back to Homepage <i class="bi bi-arrow-right ms-2"></i>
-                </a>
-                <a href="/blog.html" class="btn btn-hero-secondary d-inline-flex align-items-center justify-content-center text-decoration-none">
-                    Browse the Blog
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,6 +10,7 @@
     <meta name="author" content="Antony Benny">
     <meta name="robots" content="index, follow">
     <meta name="googlebot" content="index, follow">
+    <meta name="theme-color" content="#050811">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://antonybennyseo.in/about.html">
@@ -37,22 +38,32 @@
     })(window,document,'script','dataLayer','GTM-N2Z49WN7');</script>
     <!-- End Google Tag Manager -->
 
-    <!-- Bootstrap CSS -->
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+    <!-- Fonts, icons & styles -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css"></noscript>
     <link rel="stylesheet" href="assets/css/main.css">
 
-    <!-- Entity Schema: Person + Organization -->
+    <!-- Entity Schema: ProfilePage + Person + Organization + Breadcrumb -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
+        {
+          "@type": "ProfilePage",
+          "@id": "https://antonybennyseo.in/about.html#webpage",
+          "url": "https://antonybennyseo.in/about.html",
+          "name": "About Antony Benny | SEO Strategist & Consultant in Kerala",
+          "mainEntity": { "@id": "https://antonybennyseo.in/about.html#person" },
+          "breadcrumb": { "@id": "https://antonybennyseo.in/about.html#breadcrumb" }
+        },
         {
           "@type": "Person",
           "@id": "https://antonybennyseo.in/about.html#person",
@@ -62,6 +73,22 @@
           "jobTitle": "SEO Expert; Co-Founder & SEO Lead, Bamboost LLP",
           "description": "Antony Benny is an SEO Expert in Kerala based in Thrissur, and the Co-Founder & SEO Lead of Bamboost LLP. He holds an MCA degree and has worked with national and international businesses, including through white-label SEO partnerships.",
           "worksFor": { "@id": "https://antonybennyseo.in/#organization" },
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certificate",
+              "name": "Advanced AI-Powered SEO Course",
+              "recognizedBy": { "@type": "Organization", "name": "Young Urban Project" },
+              "dateCreated": "2026-02-23"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certificate",
+              "name": "AEO, GEO & AI Search Optimization Training",
+              "recognizedBy": { "@type": "Organization", "name": "Creating Digital Aspirants (CDA)" },
+              "dateCreated": "2026-07-07"
+            }
+          ],
           "sameAs": [
             "https://www.linkedin.com/in/antonybenny/",
             "https://www.youtube.com/@antony_benny",
@@ -83,6 +110,14 @@
             "addressRegion": "Kerala",
             "addressCountry": "IN"
           }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://antonybennyseo.in/about.html#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://antonybennyseo.in/" },
+            { "@type": "ListItem", "position": 2, "name": "About", "item": "https://antonybennyseo.in/about.html" }
+          ]
         }
       ]
     }
@@ -97,161 +132,287 @@
 
     gtag('config', 'G-6HTW9GYNJE');
     </script>
-
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N2Z49WN7"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
-     
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand fs-4" href="/">Antony<span class="text-accent">Benny</span></a>
-            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <a href="contact.html" class="btn btn-contact">Contact Me</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Page Header -->
-    <header class="page-header">
-        <div class="container">
-            <h1 class="display-3 mb-3">About <span class="text-accent">Me</span></h1>
-            <p class="lead mx-auto" style="max-width: 600px;">Your trusted SEO Expert in Kerala dedicated to helping businesses achieve top search rankings and sustainable growth</p>
+<!-- layout:header about -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="shell">
+            <a class="brand" href="./" aria-label="Antony Benny, SEO Expert in Kerala: home">
+                <span class="brand-mark" aria-hidden="true">AB</span>
+                <span class="brand-name">Antony<span>Benny</span></span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="site-nav" aria-label="Main">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="./">Home</a></li>
+                    <li><a class="nav-link" href="about.html" aria-current="page">About</a></li>
+                    <li class="has-dropdown">
+                        <button class="nav-link" type="button" aria-expanded="false" aria-controls="services-menu">Services <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+                        <ul class="dropdown" id="services-menu">
+                        <li><a href="services/technical-seo-services-kerala.html"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span>Technical SEO<small>Crawling, indexing, speed &amp; schema</small></span></a></li>
+                        <li><a href="services/local-seo-services-kerala.html"><i class="bi bi-geo-alt" aria-hidden="true"></i><span>Local SEO<small>Google Maps &amp; the Local Pack</small></span></a></li>
+                        <li><a href="services/on-page-seo-services-kerala.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span>On-Page SEO<small>Content, titles &amp; internal links</small></span></a></li>
+                        <li><a href="services/off-page-seo-services-kerala.html"><i class="bi bi-link-45deg" aria-hidden="true"></i><span>Off-Page SEO<small>Authority &amp; link building</small></span></a></li>
+                            <li><a href="./#services"><i class="bi bi-grid" aria-hidden="true"></i><span>All services<small>SEO, AEO, GEO &amp; consulting</small></span></a></li>
+                        </ul>
+                    </li>
+                    <li><a class="nav-link" href="./#work">Portfolio</a></li>
+                    <li><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="contact.html" class="button button--primary button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </nav>
         </div>
     </header>
+<!-- /layout:header -->
 
-    <!-- Main Content -->
-    <section class="py-5">
-        <div class="container">
-            <div class="row g-5 align-items-center mb-5">
-                <div class="col-lg-6">
-                    <div class="position-relative">
-                         <div class="position-absolute top-0 start-0 w-100 h-100 bg-accent opacity-10 rounded-4 blur-xl" style="filter: blur(40px); z-index: -1;"></div>
-                        <img src="images/antonybenny-seo-strategist.jpeg" alt="Antony Benny seo-strategist" width="512" height="819" class="img-fluid rounded-4 border border-secondary border-opacity-25 shadow-lg" style="max-height: 550px; width: 100%; object-fit: cover;">
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h2 class="h1 fw-bold mb-4">Driven by Data, Inspired by Growth</h2>
-                    <p class="mb-4">I'm Antony Benny, an SEO Expert in Kerala based in <a href="seo-expert-in-thrissur.html" class="text-accent text-decoration-none fw-semibold">Thrissur</a>, specializing in helping businesses strengthen their search visibility, grow organic traffic, and generate qualified leads. I hold an MCA degree and bring hands-on experience across multiple SEO projects, having worked with national and international businesses across a range of industries - including through white-label SEO partnerships that have exposed me to diverse markets, industries, and business challenges. I'm also the Co-Founder &amp; SEO Lead of Bamboost LLP.</p>
-                    <p class="mb-4">My approach to SEO is rooted in data, search intent, and technical precision, combined with creative content and competitive analysis. Instead of one-size-fits-all tactics, I design customized SEO strategies tailored to each business's industry, audience, and growth stage ensuring sustainable results that align with evolving search engine algorithms.</p>
-                    <p>I collaborate with businesses that value transparency, ethical SEO practices, and measurable performance. My expertise spans technical SEO, on-page SEO, off-page SEO, and local SEO, with a growing focus on AI Search, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) as the search landscape continues to evolve. Whether it's strengthening local visibility in Kerala or competing in broader markets, my goal remains the same: to turn search engines into a consistent, reliable growth channel for your business.</p>
+    <main id="main">
+        <section class="dark-band page-hero" aria-labelledby="page-title">
+            <div class="shell">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <ol>
+                        <li><a href="./">Home</a></li>
+                        <li><span aria-current="page">About</span></li>
+                    </ol>
+                </nav>
+                <span class="eyebrow">About me</span>
+                <h1 id="page-title">Antony Benny, SEO strategist &amp; consultant in Kerala</h1>
+                <p class="lead">Your trusted SEO Expert in Kerala, dedicated to helping businesses achieve top search rankings and sustainable growth.</p>
+                <div class="button-row">
+                    <a href="contact.html" class="button button--primary">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                    <a href="./#work" class="button button--ghost">View My Work</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Values Section -->
-    <section class="py-5 bg-dark-lighter" style="background-color: var(--bg-surface);">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="fw-bold text-white">Core Values</h2>
-                <p class="section-subtitle">The principles that guide every project I undertake.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="card-custom text-center">
-                        <i class="bi bi-check-circle fs-1 text-accent mb-3"></i>
-                        <h4 class="text-white">Transparency</h4>
-                        <p class="small mb-0">No hidden tactics or secret sauces. You get clear reports and honest communication about what's working.</p>
+        <!-- Story -->
+        <section class="section" aria-labelledby="story-title">
+            <div class="shell">
+                <div class="split split--top">
+                    <div class="about-visual reveal">
+                        <div class="about-photo">
+                            <img src="images/antonybenny-seo-strategist.webp"
+                                 srcset="images/antonybenny-seo-strategist-560.webp 560w, images/antonybenny-seo-strategist.webp 900w"
+                                 sizes="(max-width: 991px) 90vw, 520px"
+                                 alt="Antony Benny, SEO strategist, working at his laptop"
+                                 width="900" height="1125" fetchpriority="high" decoding="async">
+                        </div>
+                        <div class="about-badge">
+                            <span class="icon-tile"><i class="bi bi-geo-alt" aria-hidden="true"></i></span>
+                            <div><strong>Thrissur, Kerala</strong><span>Working across India &amp; beyond</span></div>
+                        </div>
                     </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card-custom text-center">
-                        <i class="bi bi-laptop fs-1 text-accent mb-3"></i>
-                        <h4 class="text-white">Continuous Learning</h4>
-                        <p class="small mb-0">SEO changes daily. I stay updated with the latest Google algorithms to keep your site ahead of the curve.</p>
+                    <div class="reveal">
+                        <span class="eyebrow">My story</span>
+                        <h2 id="story-title">Driven by data, inspired by growth</h2>
+                        <p>I'm Antony Benny, an SEO Expert in Kerala based in <a href="seo-expert-in-thrissur.html">Thrissur</a>, specializing in helping businesses strengthen their search visibility, grow organic traffic, and generate qualified leads. I hold an MCA degree and bring hands-on experience across multiple SEO projects, having worked with national and international businesses across a range of industries, including through white-label SEO partnerships that have exposed me to diverse markets, industries, and business challenges. I'm also the Co-Founder &amp; SEO Lead of Bamboost LLP.</p>
+                        <p>My approach to SEO is rooted in data, search intent, and technical precision, combined with creative content and competitive analysis. Instead of one-size-fits-all tactics, I design customized SEO strategies tailored to each business's industry, audience, and growth stage, ensuring sustainable results that align with evolving search engine algorithms.</p>
+                        <p>I collaborate with businesses that value transparency, ethical SEO practices, and measurable performance. My expertise spans technical SEO, on-page SEO, off-page SEO, and local SEO, with a growing focus on AI Search, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) as the search landscape continues to evolve. Whether it's strengthening local visibility in Kerala or competing in broader markets, my goal remains the same: to turn search engines into a consistent, reliable growth channel for your business.</p>
+                        <ul class="chip-list" style="margin-top:1.75rem" aria-label="Areas of expertise">
+                            <li class="chip">Technical SEO</li>
+                            <li class="chip">On-Page SEO</li>
+                            <li class="chip">Off-Page SEO</li>
+                            <li class="chip">Local SEO</li>
+                            <li class="chip">AEO</li>
+                            <li class="chip">GEO</li>
+                            <li class="chip">SEO Strategy</li>
+                        </ul>
                     </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card-custom text-center">
-                        <i class="bi bi-heart fs-1 text-accent mb-3"></i>
-                        <h4 class="text-white">Client Success First</h4>
-                        <p class="small mb-0">Your ROI is my metric. If you aren't growing, I'm not succeeding. I treat your business like my own.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="py-5">
-        <div class="container">
-            <div class="p-5 rounded-5 text-center position-relative overflow-hidden" style="background: var(--gradient-cta);">
-                <div class="position-relative z-1">
-                    <h2 class="display-6 fw-bold text-white mb-4">Ready to work with me?</h2>
-                    <p class="mb-4 text-white opacity-75">Let's discuss how we can take your business to the next level.</p>
-                    <a href="contact.html" class="btn btn-light rounded-pill px-5 py-3 fw-bold text-primary">Get in Touch</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="row g-5 mb-5">
-                <div class="col-lg-5">
-                    <a class="navbar-brand fs-3 text-white d-block mb-3" href="/">Antony<span class="text-accent">Benny</span></a>
-                    <p class="--text-muted small mb-4" style="max-width: 350px;">
-    Helping businesses dominate search rankings with proven SEO strategies. Based in Kerala, serving clients globally.
-</p>
-                    <div class="d-flex gap-3">
-                        <a href="https://www.linkedin.com/in/antonybenny/" class="social-link"><i class="bi bi-linkedin"></i></a>
-                        <a href="https://www.youtube.com/@antony_benny" class="social-link"><i class="bi bi-youtube"></i></a>
-                        <a href="https://www.instagram.com/antonybenny_seo/" class="social-link"><i class="bi bi-instagram"></i></a>
-                        <a href="https://www.facebook.com/share/1GVBX9SvyV/" class="social-link"><i class="bi bi-facebook"></i></a>
+        <!-- At a glance -->
+        <section class="section section--soft section--tight" aria-labelledby="glance-title">
+            <div class="shell">
+                <h2 id="glance-title" class="visually-hidden">At a glance</h2>
+                <div class="grid grid-4 reveal-stagger">
+                    <div class="card info-card"><span class="icon-tile"><i class="bi bi-mortarboard" aria-hidden="true"></i></span><div><small>Education</small><strong>MCA Graduate</strong></div></div>
+                    <div class="card info-card"><span class="icon-tile"><i class="bi bi-building" aria-hidden="true"></i></span><div><small>Role</small><strong>Co-Founder &amp; SEO Lead, Bamboost LLP</strong></div></div>
+                    <div class="card info-card"><span class="icon-tile"><i class="bi bi-globe2" aria-hidden="true"></i></span><div><small>Clients</small><strong>National &amp; international</strong></div></div>
+                    <div class="card info-card"><span class="icon-tile"><i class="bi bi-person-check" aria-hidden="true"></i></span><div><small>Way of working</small><strong>Direct, one point of contact</strong></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission -->
+        <section class="section" aria-labelledby="mission-title">
+            <div class="shell">
+                <div class="split">
+                    <div class="reveal">
+                        <span class="eyebrow">My mission</span>
+                        <h2 id="mission-title">SEO that drives real business growth, not just rankings</h2>
+                        <p>Committed to ethical practices, continuous learning, and a client-first philosophy.</p>
+                    </div>
+                    <blockquote class="quote-block reveal">
+                        To empower businesses with data-driven SEO strategies that not only improve search rankings but also drive real business growth.
+                        <footer>Antony Benny</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values -->
+        <section class="section section--soft" aria-labelledby="values-title">
+            <div class="shell">
+                <div class="section-head section-head--center reveal">
+                    <span class="eyebrow">Core values</span>
+                    <h2 id="values-title">The principles that guide every project</h2>
+                </div>
+                <div class="grid grid-3 values-grid reveal-stagger">
+                    <article class="card card--hover">
+                        <span class="icon-tile"><i class="bi bi-eye" aria-hidden="true"></i></span>
+                        <h3>Transparency</h3>
+                        <p>No hidden tactics or secret sauces. You get clear reports and honest communication about what's working.</p>
+                    </article>
+                    <article class="card card--hover">
+                        <span class="icon-tile"><i class="bi bi-book" aria-hidden="true"></i></span>
+                        <h3>Continuous learning</h3>
+                        <p>SEO changes daily. I stay updated with the latest Google algorithms to keep your site ahead of the curve.</p>
+                    </article>
+                    <article class="card card--hover">
+                        <span class="icon-tile"><i class="bi bi-heart" aria-hidden="true"></i></span>
+                        <h3>Client success first</h3>
+                        <p>Your ROI is my metric. If you aren't growing, I'm not succeeding. I treat your business like my own.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Approach -->
+        <section class="section" aria-labelledby="approach-title">
+            <div class="shell">
+                <div class="split split--top">
+                    <div class="reveal">
+                        <span class="eyebrow">How I approach SEO</span>
+                        <h2 id="approach-title">A consistent process, applied to every project</h2>
+                        <p>Every engagement follows the same six stages, so the work stays connected to your business objectives and you always know what comes next.</p>
+                        <div class="button-row" style="margin-top:1.75rem">
+                            <a href="./#process" class="button button--outline">See the full process <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                    <ol class="timeline reveal">
+                        <li><h3>Research</h3><p>Understanding the business, its audience, and the competitive search landscape.</p></li>
+                        <li><h3>Audit</h3><p>Reviewing the current state of technical, on-page, and off-page SEO.</p></li>
+                        <li><h3>Strategy</h3><p>Building a plan that connects SEO activity to business objectives.</p></li>
+                        <li><h3>Implementation</h3><p>Executing technical fixes, content optimization, and off-page work.</p></li>
+                        <li><h3>Measurement</h3><p>Tracking search visibility, organic traffic, and lead outcomes.</p></li>
+                        <li><h3>Optimization</h3><p>Refining the approach based on what the data shows.</p></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="section section--soft" aria-labelledby="cert-title">
+            <div class="shell">
+                <div class="section-head section-head--center reveal">
+                    <span class="eyebrow">Certifications</span>
+                    <h2 id="cert-title">Professional training in AI-powered search</h2>
+                </div>
+                <div class="cert-grid reveal-stagger">
+                    <article class="card cert-card">
+                        <a href="images/certificates/antony-benny-advanced-ai-powered-seo-course-certificate.png" target="_blank" rel="noopener" class="cert-thumb" aria-label="View full Advanced AI-Powered SEO Course certificate (opens in a new tab)">
+                            <img src="images/certificates/antony-benny-advanced-ai-powered-seo-course-certificate.webp" alt="Antony Benny's Advanced AI-Powered SEO Course completion certificate from Young Urban Project" width="1198" height="668" loading="lazy" decoding="async">
+                            <span class="chip"><i class="bi bi-zoom-in" aria-hidden="true"></i> View</span>
+                        </a>
+                        <div class="cert-body"><h3>Advanced AI-Powered SEO Course</h3><p>Young Urban Project &middot; Completed February 2026</p></div>
+                    </article>
+                    <article class="card cert-card">
+                        <a href="images/certificates/antony-benny-aeo-geo-ai-search-optimization-certificate.png" target="_blank" rel="noopener" class="cert-thumb" aria-label="View full AEO, GEO and AI Search Optimization certificate (opens in a new tab)">
+                            <img src="images/certificates/antony-benny-aeo-geo-ai-search-optimization-certificate.webp" alt="Antony Benny's AEO, GEO and AI Search Optimization certificate from Creating Digital Aspirants (CDA)" width="992" height="703" loading="lazy" decoding="async">
+                            <span class="chip"><i class="bi bi-zoom-in" aria-hidden="true"></i> View</span>
+                        </a>
+                        <div class="cert-body"><h3>AEO, GEO &amp; AI Search Optimization</h3><p>Creating Digital Aspirants (CDA) &middot; Completed July 2026</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="dark-band cta-band" aria-labelledby="cta-title">
+            <div class="shell center">
+                <span class="eyebrow">Ready to work with me?</span>
+                <h2 id="cta-title" style="max-width:760px;margin-left:auto;margin-right:auto">Let&rsquo;s discuss how to take your business to the next level.</h2>
+                <p class="lead" style="margin:0 auto 2rem">A free, honest conversation about where your site stands and what&rsquo;s realistic.</p>
+                <div class="button-row" style="justify-content:center">
+                    <a href="contact.html" class="button button--primary">Get in Touch <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                    <a href="https://wa.me/918086374912" target="_blank" rel="noopener" class="button button--ghost"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp Me</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- layout:footer -->
+    <footer class="site-footer">
+        <div class="shell">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="./" aria-label="Antony Benny: home">
+                        <span class="brand-mark" aria-hidden="true">AB</span>
+                        <span class="brand-name">Antony<span>Benny</span></span>
+                    </a>
+                    <p>SEO Expert in Kerala and Co-Founder &amp; SEO Lead of Bamboost LLP, helping businesses grow through ethical, data-driven SEO, AEO and GEO. Based in Thrissur, working with clients across India and beyond.</p>
+                    <div class="socials">
+                        <a href="https://www.linkedin.com/in/antonybenny/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/@antony_benny" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/antonybenny_seo/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/share/1GVBX9SvyV/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
                     </div>
                 </div>
-                <div class="col-lg-2 col-6">
-                    <h5 class="text-white fw-bold mb-4">Quick Links</h5>
-                    <ul class="list-unstyled d-flex flex-column gap-2">
-                        <li><a href="/" class="footer-link small">Home</a></li>
-                        <li><a href="about.html" class="footer-link small">About</a></li>
-                        <li><a href="blog.html" class="footer-link small">Blog</a></li>
-                        <li><a href="contact.html" class="footer-link small">Contact</a></li>
+                <div>
+                    <p class="footer-title">Explore</p>
+                    <ul class="footer-links">
+                        <li><a href="./">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="./#work">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="seo-expert-in-thrissur.html">SEO Expert in Thrissur</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-2 col-6">
-                    <h5 class="text-white fw-bold mb-4">Services</h5>
-                    <ul class="list-unstyled d-flex flex-column gap-2">
-                        <li><a href="services/on-page-seo-services-kerala.html" class="footer-link small">On-Page SEO</a></li>
-                        <li><a href="services/off-page-seo-services-kerala.html" class="footer-link small">Off-Page SEO</a></li>
-                        <li><a href="services/technical-seo-services-kerala.html" class="footer-link small">Technical SEO</a></li>
-                        <li><a href="services/local-seo-services-kerala.html" class="footer-link small">Local SEO</a></li>
+                <div>
+                    <p class="footer-title">Services</p>
+                    <ul class="footer-links">
+                        <li><a href="services/technical-seo-services-kerala.html">Technical SEO</a></li>
+                        <li><a href="services/local-seo-services-kerala.html">Local SEO</a></li>
+                        <li><a href="services/on-page-seo-services-kerala.html">On-Page SEO</a></li>
+                        <li><a href="services/off-page-seo-services-kerala.html">Off-Page SEO</a></li>
+                        <li><a href="blogs/geneative-engine-optimization.html">AEO &amp; GEO</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-3 col-md-6 col-12">
-                    <h5 class="text-white fw-bold mb-4">Contact</h5>
-                    <ul class="list-unstyled d-flex flex-column gap-3">
-                        <li class="d-flex gap-2 small" style="color: var(--text-muted);"><i class="bi bi-geo-alt"></i> Kerala, India</li>
-                        <li><a href="tel:+918086374912" class="footer-link small d-flex gap-2"><i class="bi bi-telephone"></i> +91 8086374912</a></li>
-                        <li><a href="mailto:antonybennyseo@gmail.com" class="footer-link small d-flex gap-2"><i class="bi bi-envelope"></i> antonybennyseo@gmail.com</a></li>
+                <div>
+                    <p class="footer-title">Contact</p>
+                    <ul class="footer-links">
+                        <li><a href="mailto:antonybennyseo@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i> antonybennyseo@gmail.com</a></li>
+                        <li><a href="tel:+918086374912"><i class="bi bi-telephone" aria-hidden="true"></i> +91 80863 74912</a></li>
+                        <li><a href="https://wa.me/918086374912" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Thrissur%2C+Kerala" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
                     </ul>
                 </div>
             </div>
-            <div class="border-top border-secondary border-opacity-25 pt-4 d-flex justify-content-between align-items-center flex-wrap">
-                <p class="--text-muted small mb-0">&copy; 2025 Antony Benny. All rights reserved.</p>
-                <div class="text-muted small">
-                    <a href="privacy-policy.html" class="text-decoration-none me-3" style="color: var(--text-muted);">Privacy Policy</a>
-                    <a href="terms-and-conditions.html" class="text-decoration-none" style="color: var(--text-muted);">Terms of Service</a>
-                </div>
+            <div class="footer-bottom">
+                <p>&copy; <span data-year>2026</span> Antony Benny. All rights reserved.</p>
+                <nav aria-label="Legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-and-conditions.html">Terms of Service</a>
+                </nav>
             </div>
         </div>
     </footer>
+    <a class="wa-float" href="https://wa.me/918086374912" target="_blank" rel="noopener" aria-label="Chat with Antony Benny on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+<!-- /layout:footer -->
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js" defer></script>
 </body>
 </html>
