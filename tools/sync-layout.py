@@ -23,6 +23,7 @@ SERVICES = [
     ("/services/local-seo-services-kerala.html", "bi-geo-alt", "Local SEO", "Google Maps &amp; the Local Pack"),
     ("/services/on-page-seo-services-kerala.html", "bi-file-earmark-text", "On-Page SEO", "Content, titles &amp; internal links"),
     ("/services/off-page-seo-services-kerala.html", "bi-link-45deg", "Off-Page SEO", "Authority &amp; link building"),
+    ("/services/aeo-geo-services-kerala.html", "bi-stars", "AEO &amp; GEO", "AI Overviews, ChatGPT &amp; Perplexity"),
 ]
 
 
@@ -60,7 +61,7 @@ def header(active):
                     <li><a class="nav-link" href="/contact.html"{cur("contact")}>Contact</a></li>
                 </ul>
                 <div class="nav-cta">
-                    <a href="/contact.html" class="button button--primary button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                    <a href="/contact.html" class="button button--light button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
                 </div>
             </nav>
         </div>
@@ -102,7 +103,6 @@ def footer():
                     <p class="footer-title">Services</p>
                     <ul class="footer-links">
 {services}
-                        <li><a href="/blogs/geneative-engine-optimization.html">AEO &amp; GEO</a></li>
                     </ul>
                 </div>
                 <div>
@@ -111,7 +111,7 @@ def footer():
                         <li><a href="mailto:antonybennyseo@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i> antonybennyseo@gmail.com</a></li>
                         <li><a href="tel:+918086374912"><i class="bi bi-telephone" aria-hidden="true"></i> +91 80863 74912</a></li>
                         <li><a href="https://wa.me/918086374912" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
-                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Thrissur%2C+Kerala" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
+                        <li><a href="https://www.google.com/maps?cid=9441526226750171891" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
                     </ul>
                 </div>
             </div>
@@ -122,6 +122,7 @@ def footer():
                     <a href="/terms-and-conditions.html">Terms of Service</a>
                 </nav>
             </div>
+            <div class="footer-wordmark" aria-hidden="true"></div>
         </div>
     </footer>
     <a class="wa-float" href="https://wa.me/918086374912" target="_blank" rel="noopener" aria-label="Chat with Antony Benny on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>"""
@@ -132,11 +133,11 @@ def form():
     return """                        <form id="portfolio-contact-form">
                             <div class="form-grid">
                                 <div class="field">
-                                    <label for="cf-name">Name</label>
+                                    <label for="cf-name">Name <span class="req" aria-hidden="true">*</span></label>
                                     <input class="input" id="cf-name" type="text" name="entry.1814419371" autocomplete="name" placeholder="Your name" required>
                                 </div>
                                 <div class="field">
-                                    <label for="cf-email">Email</label>
+                                    <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
                                     <input class="input" id="cf-email" type="email" name="entry.841425161" autocomplete="email" placeholder="you@company.com" required>
                                 </div>
                             </div>
@@ -145,7 +146,7 @@ def form():
                                 <input class="input" id="cf-site" type="text" inputmode="url" name="entry.869385120" autocomplete="url" placeholder="example.com">
                             </div>
                             <div class="field">
-                                <label for="cf-msg">How can I help?</label>
+                                <label for="cf-msg">How can I help? <span class="req" aria-hidden="true">*</span></label>
                                 <textarea class="input" id="cf-msg" name="entry.252903103" rows="4" placeholder="Tell me about your business and SEO goals" required></textarea>
                             </div>
                             <button type="submit" id="submit-btn" class="button button--primary button--block">

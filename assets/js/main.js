@@ -32,6 +32,7 @@
 
     function setNav(open) {
         document.body.classList.toggle('nav-open', open);
+        document.dispatchEvent(new CustomEvent('nav:toggle', { detail: open }));
         if (toggle) {
             toggle.setAttribute('aria-expanded', String(open));
             toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');

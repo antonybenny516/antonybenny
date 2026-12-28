@@ -10,7 +10,7 @@
     <meta name="author" content="Antony Benny">
     <meta name="robots" content="index, follow">
     <meta name="googlebot" content="index, follow">
-    <meta name="theme-color" content="#050811">
+    <meta name="theme-color" content="#111111">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://antonybennyseo.in/contact.html">
@@ -47,10 +47,8 @@
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
     <!-- Fonts, icons & styles -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css"></noscript>
     <link rel="stylesheet" href="assets/css/main.css">
@@ -61,21 +59,48 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "ContactPage",
-          "@id": "https://antonybennyseo.in/contact.html#webpage",
-          "url": "https://antonybennyseo.in/contact.html",
-          "name": "Contact Antony Benny | SEO Expert in Kerala",
-          "about": { "@id": "https://antonybennyseo.in/about.html#person" },
-          "breadcrumb": { "@id": "https://antonybennyseo.in/contact.html#breadcrumb" }
-        },
-        {
           "@type": "Person",
           "@id": "https://antonybennyseo.in/about.html#person",
           "name": "Antony Benny",
           "url": "https://antonybennyseo.in/about.html",
           "image": "https://antonybennyseo.in/images/antonybenny-seo-expert-in-kerala.jpg",
           "jobTitle": "SEO Expert; Co-Founder & SEO Lead, Bamboost LLP",
-          "worksFor": { "@id": "https://antonybennyseo.in/#organization" },
+          "description": "Antony Benny is an SEO Expert in Kerala based in Thrissur, and the Co-Founder & SEO Lead of Bamboost LLP. He holds an MCA degree and has worked with national and international businesses, including through white-label SEO partnerships.",
+          "worksFor": {
+            "@id": "https://bamboost.in/#organization"
+          },
+          "knowsAbout": [
+            "Search Engine Optimization",
+            "Technical SEO",
+            "Local SEO",
+            "On-Page SEO",
+            "Off-Page SEO",
+            "Google Business Profile Optimization",
+            "Answer Engine Optimization",
+            "Generative Engine Optimization"
+          ],
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certificate",
+              "name": "Advanced AI-Powered SEO Course",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Young Urban Project"
+              },
+              "dateCreated": "2026-02-23"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certificate",
+              "name": "AEO, GEO & AI Search Optimization",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Creating Digital Aspirants (CDA)"
+              },
+              "dateCreated": "2026-07-07"
+            }
+          ],
           "sameAs": [
             "https://www.linkedin.com/in/antonybenny/",
             "https://www.youtube.com/@antony_benny",
@@ -84,27 +109,74 @@
           ]
         },
         {
-          "@type": "Organization",
-          "@id": "https://antonybennyseo.in/#organization",
-          "name": "Bamboost LLP",
+          "@type": "ProfessionalService",
+          "@id": "https://antonybennyseo.in/#business",
+          "name": "Antony Benny",
           "url": "https://antonybennyseo.in/",
-          "founder": { "@id": "https://antonybennyseo.in/about.html#person" },
-          "employee": { "@id": "https://antonybennyseo.in/about.html#person" },
+          "image": "https://antonybennyseo.in/images/antonybenny-seo-expert-in-kerala.jpg",
+          "founder": {
+            "@id": "https://antonybennyseo.in/about.html#person"
+          },
+          "telephone": "+91 80863 74912",
           "email": "antonybennyseo@gmail.com",
-          "telephone": "+91-8086374912",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Thrissur",
             "addressRegion": "Kerala",
             "addressCountry": "IN"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Thrissur"
+            },
+            {
+              "@type": "State",
+              "name": "Kerala"
+            }
+          ],
+          "hasMap": "https://www.google.com/maps?cid=9441526226750171891",
+          "sameAs": [
+            "https://www.google.com/maps?cid=9441526226750171891"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://bamboost.in/#organization",
+          "name": "Bamboost LLP",
+          "url": "https://bamboost.in/",
+          "founder": {
+            "@id": "https://antonybennyseo.in/about.html#person"
+          }
+        },
+        {
+          "@type": "ContactPage",
+          "@id": "https://antonybennyseo.in/contact.html#webpage",
+          "url": "https://antonybennyseo.in/contact.html",
+          "name": "Contact Antony Benny | SEO Expert in Kerala",
+          "about": {
+            "@id": "https://antonybennyseo.in/about.html#person"
+          },
+          "breadcrumb": {
+            "@id": "https://antonybennyseo.in/contact.html#breadcrumb"
           }
         },
         {
           "@type": "BreadcrumbList",
           "@id": "https://antonybennyseo.in/contact.html#breadcrumb",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://antonybennyseo.in/" },
-            { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://antonybennyseo.in/contact.html" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://antonybennyseo.in/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Contact",
+              "item": "https://antonybennyseo.in/contact.html"
+            }
           ]
         }
       ]
@@ -139,6 +211,7 @@
                         <li><a href="services/local-seo-services-kerala.html"><i class="bi bi-geo-alt" aria-hidden="true"></i><span>Local SEO<small>Google Maps &amp; the Local Pack</small></span></a></li>
                         <li><a href="services/on-page-seo-services-kerala.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span>On-Page SEO<small>Content, titles &amp; internal links</small></span></a></li>
                         <li><a href="services/off-page-seo-services-kerala.html"><i class="bi bi-link-45deg" aria-hidden="true"></i><span>Off-Page SEO<small>Authority &amp; link building</small></span></a></li>
+                        <li><a href="services/aeo-geo-services-kerala.html"><i class="bi bi-stars" aria-hidden="true"></i><span>AEO &amp; GEO<small>AI Overviews, ChatGPT &amp; Perplexity</small></span></a></li>
                             <li><a href="./#services"><i class="bi bi-grid" aria-hidden="true"></i><span>All services<small>SEO, AEO, GEO &amp; consulting</small></span></a></li>
                         </ul>
                     </li>
@@ -147,7 +220,7 @@
                     <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
                 </ul>
                 <div class="nav-cta">
-                    <a href="contact.html" class="button button--primary button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                    <a href="contact.html" class="button button--light button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
                 </div>
             </nav>
         </div>
@@ -171,19 +244,20 @@
 
         <section class="section" style="padding-top:0" aria-label="Contact options">
             <div class="shell">
-                <div class="split split--top split--form overlap-up">
+                <div class="split split--form contact-panel overlap-up">
                     <div class="form-card reveal">
-                        <h2 style="font-size:1.5rem;margin-bottom:.35rem">Send me a message</h2>
+                        <span class="eyebrow eyebrow--line">Get in touch</span>
+                        <h2>Send me a message</h2>
                         <p>I usually reply within one working day.</p>
 <!-- layout:form -->
                         <form id="portfolio-contact-form">
                             <div class="form-grid">
                                 <div class="field">
-                                    <label for="cf-name">Name</label>
+                                    <label for="cf-name">Name <span class="req" aria-hidden="true">*</span></label>
                                     <input class="input" id="cf-name" type="text" name="entry.1814419371" autocomplete="name" placeholder="Your name" required>
                                 </div>
                                 <div class="field">
-                                    <label for="cf-email">Email</label>
+                                    <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
                                     <input class="input" id="cf-email" type="email" name="entry.841425161" autocomplete="email" placeholder="you@company.com" required>
                                 </div>
                             </div>
@@ -192,7 +266,7 @@
                                 <input class="input" id="cf-site" type="text" inputmode="url" name="entry.869385120" autocomplete="url" placeholder="example.com">
                             </div>
                             <div class="field">
-                                <label for="cf-msg">How can I help?</label>
+                                <label for="cf-msg">How can I help? <span class="req" aria-hidden="true">*</span></label>
                                 <textarea class="input" id="cf-msg" name="entry.252903103" rows="4" placeholder="Tell me about your business and SEO goals" required></textarea>
                             </div>
                             <button type="submit" id="submit-btn" class="button button--primary button--block">
@@ -204,7 +278,7 @@
 <!-- /layout:form -->
                     </div>
 
-                    <div class="stack reveal-stagger">
+                    <div class="contact-side reveal-stagger">
                         <div class="card info-card">
                             <span class="icon-tile"><i class="bi bi-envelope" aria-hidden="true"></i></span>
                             <div><small>Email me</small><a href="mailto:antonybennyseo@gmail.com">antonybennyseo@gmail.com</a></div>
@@ -218,10 +292,14 @@
                             <div><small>Location</small><strong>Thrissur, Kerala, India</strong></div>
                         </div>
                         <div class="card wa-card">
-                            <span class="icon-tile"><i class="bi bi-whatsapp" aria-hidden="true"></i></span>
-                            <h3>Chat on WhatsApp</h3>
-                            <p>Fastest way to reach me. Responses usually within 1 hour.</p>
-                            <a href="https://wa.me/918086374912" target="_blank" rel="noopener" class="button button--light button--block" style="margin-top:1.25rem;color:#0d6b3a">Message Now <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                            <div class="info-card">
+                                <span class="icon-tile"><i class="bi bi-whatsapp" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3>Chat on WhatsApp</h3>
+                                    <p>Fastest way to reach me. Responses usually within 1 hour.</p>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/918086374912" target="_blank" rel="noopener" class="button button--line button--block">Message Now <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
                         </div>
                     </div>
                 </div>
@@ -233,7 +311,7 @@
             <div class="shell">
                 <div class="section-head section-head--center reveal">
                     <span class="eyebrow">What happens next</span>
-                    <h2 id="next-title">A simple, no-pressure start</h2>
+                    <h2 id="next-title">Let's Turn Visibility Into Growth.</h2>
                 </div>
                 <div class="grid grid-3 reveal-stagger">
                     <article class="card">
@@ -266,17 +344,17 @@
                         <ul class="fact-list">
                             <li><span class="icon-tile"><i class="bi bi-geo-alt" aria-hidden="true"></i></span><div><small>Location</small><strong>Thrissur, Kerala, India</strong></div></li>
                         </ul>
-                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kerala%2C+India" target="_blank" rel="noopener" class="button button--outline" aria-label="Open Kerala, India in Google Maps (opens in a new tab)">Open in Maps <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+                        <a href="https://www.google.com/maps?cid=9441526226750171891" target="_blank" rel="noopener" class="button button--outline" aria-label="Open Antony Benny's Google Business Profile in Google Maps (opens in a new tab)">Open in Maps <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
                     </div>
                     <div class="map-card reveal">
                         <div class="map-overlay-badge"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Kerala, India</div>
-                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kerala%2C+India" target="_blank" rel="noopener" class="map-open-link" aria-label="Open Kerala, India in Google Maps (opens in a new tab)">Open in Maps <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+                        <a href="https://www.google.com/maps?cid=9441526226750171891" target="_blank" rel="noopener" class="map-open-link" aria-label="Open Antony Benny's Google Business Profile in Google Maps (opens in a new tab)">Open in Maps <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
                         <div class="map-container"
                              role="region"
                              aria-label="Interactive map of Kerala with Thrissur highlighted"
                              data-location-map='{"boundaryUrl":"assets/geo/kerala-state.geojson","highlight":{"coords":[10.5276,76.2144],"label":"Thrissur, Kerala"},"fallbackCenter":[10.54,76.14],"fallbackZoom":7}'>
                             <div class="map-loading">Loading interactive map&hellip;</div>
-                            <noscript><div class="map-loading"><a href="https://www.google.com/maps/search/?api=1&amp;query=Kerala%2C+India" target="_blank" rel="noopener">View Kerala on Google Maps</a></div></noscript>
+                            <noscript><div class="map-loading"><a href="https://www.google.com/maps?cid=9441526226750171891" target="_blank" rel="noopener">View my Google Business Profile on Google Maps</a></div></noscript>
                         </div>
                     </div>
                 </div>
@@ -319,7 +397,7 @@
                         <li><a href="services/local-seo-services-kerala.html">Local SEO</a></li>
                         <li><a href="services/on-page-seo-services-kerala.html">On-Page SEO</a></li>
                         <li><a href="services/off-page-seo-services-kerala.html">Off-Page SEO</a></li>
-                        <li><a href="blogs/geneative-engine-optimization.html">AEO &amp; GEO</a></li>
+                        <li><a href="services/aeo-geo-services-kerala.html">AEO &amp; GEO</a></li>
                     </ul>
                 </div>
                 <div>
@@ -328,7 +406,7 @@
                         <li><a href="mailto:antonybennyseo@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i> antonybennyseo@gmail.com</a></li>
                         <li><a href="tel:+918086374912"><i class="bi bi-telephone" aria-hidden="true"></i> +91 80863 74912</a></li>
                         <li><a href="https://wa.me/918086374912" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
-                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Thrissur%2C+Kerala" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
+                        <li><a href="https://www.google.com/maps?cid=9441526226750171891" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
                     </ul>
                 </div>
             </div>
@@ -339,6 +417,7 @@
                     <a href="terms-and-conditions.html">Terms of Service</a>
                 </nav>
             </div>
+            <div class="footer-wordmark" aria-hidden="true"></div>
         </div>
     </footer>
     <a class="wa-float" href="https://wa.me/918086374912" target="_blank" rel="noopener" aria-label="Chat with Antony Benny on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>

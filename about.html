@@ -10,7 +10,7 @@
     <meta name="author" content="Antony Benny">
     <meta name="robots" content="index, follow">
     <meta name="googlebot" content="index, follow">
-    <meta name="theme-color" content="#050811">
+    <meta name="theme-color" content="#111111">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://antonybennyseo.in/about.html">
@@ -43,10 +43,8 @@
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
     <!-- Fonts, icons & styles -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css"></noscript>
     <link rel="stylesheet" href="assets/css/main.css">
@@ -57,14 +55,6 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "ProfilePage",
-          "@id": "https://antonybennyseo.in/about.html#webpage",
-          "url": "https://antonybennyseo.in/about.html",
-          "name": "About Antony Benny | SEO Strategist & Consultant in Kerala",
-          "mainEntity": { "@id": "https://antonybennyseo.in/about.html#person" },
-          "breadcrumb": { "@id": "https://antonybennyseo.in/about.html#breadcrumb" }
-        },
-        {
           "@type": "Person",
           "@id": "https://antonybennyseo.in/about.html#person",
           "name": "Antony Benny",
@@ -72,20 +62,38 @@
           "image": "https://antonybennyseo.in/images/antonybenny-seo-expert-in-kerala.jpg",
           "jobTitle": "SEO Expert; Co-Founder & SEO Lead, Bamboost LLP",
           "description": "Antony Benny is an SEO Expert in Kerala based in Thrissur, and the Co-Founder & SEO Lead of Bamboost LLP. He holds an MCA degree and has worked with national and international businesses, including through white-label SEO partnerships.",
-          "worksFor": { "@id": "https://antonybennyseo.in/#organization" },
+          "worksFor": {
+            "@id": "https://bamboost.in/#organization"
+          },
+          "knowsAbout": [
+            "Search Engine Optimization",
+            "Technical SEO",
+            "Local SEO",
+            "On-Page SEO",
+            "Off-Page SEO",
+            "Google Business Profile Optimization",
+            "Answer Engine Optimization",
+            "Generative Engine Optimization"
+          ],
           "hasCredential": [
             {
               "@type": "EducationalOccupationalCredential",
               "credentialCategory": "certificate",
               "name": "Advanced AI-Powered SEO Course",
-              "recognizedBy": { "@type": "Organization", "name": "Young Urban Project" },
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Young Urban Project"
+              },
               "dateCreated": "2026-02-23"
             },
             {
               "@type": "EducationalOccupationalCredential",
               "credentialCategory": "certificate",
-              "name": "AEO, GEO & AI Search Optimization Training",
-              "recognizedBy": { "@type": "Organization", "name": "Creating Digital Aspirants (CDA)" },
+              "name": "AEO, GEO & AI Search Optimization",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Creating Digital Aspirants (CDA)"
+              },
               "dateCreated": "2026-07-07"
             }
           ],
@@ -97,26 +105,74 @@
           ]
         },
         {
-          "@type": "Organization",
-          "@id": "https://antonybennyseo.in/#organization",
-          "name": "Bamboost LLP",
+          "@type": "ProfessionalService",
+          "@id": "https://antonybennyseo.in/#business",
+          "name": "Antony Benny",
           "url": "https://antonybennyseo.in/",
-          "founder": { "@id": "https://antonybennyseo.in/about.html#person" },
-          "employee": { "@id": "https://antonybennyseo.in/about.html#person" },
+          "image": "https://antonybennyseo.in/images/antonybenny-seo-expert-in-kerala.jpg",
+          "founder": {
+            "@id": "https://antonybennyseo.in/about.html#person"
+          },
+          "telephone": "+91 80863 74912",
           "email": "antonybennyseo@gmail.com",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Thrissur",
             "addressRegion": "Kerala",
             "addressCountry": "IN"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Thrissur"
+            },
+            {
+              "@type": "State",
+              "name": "Kerala"
+            }
+          ],
+          "hasMap": "https://www.google.com/maps?cid=9441526226750171891",
+          "sameAs": [
+            "https://www.google.com/maps?cid=9441526226750171891"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://bamboost.in/#organization",
+          "name": "Bamboost LLP",
+          "url": "https://bamboost.in/",
+          "founder": {
+            "@id": "https://antonybennyseo.in/about.html#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://antonybennyseo.in/about.html#webpage",
+          "url": "https://antonybennyseo.in/about.html",
+          "name": "About Antony Benny | SEO Strategist & Consultant in Kerala",
+          "mainEntity": {
+            "@id": "https://antonybennyseo.in/about.html#person"
+          },
+          "breadcrumb": {
+            "@id": "https://antonybennyseo.in/about.html#breadcrumb"
           }
         },
         {
           "@type": "BreadcrumbList",
           "@id": "https://antonybennyseo.in/about.html#breadcrumb",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://antonybennyseo.in/" },
-            { "@type": "ListItem", "position": 2, "name": "About", "item": "https://antonybennyseo.in/about.html" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://antonybennyseo.in/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About",
+              "item": "https://antonybennyseo.in/about.html"
+            }
           ]
         }
       ]
@@ -161,6 +217,7 @@
                         <li><a href="services/local-seo-services-kerala.html"><i class="bi bi-geo-alt" aria-hidden="true"></i><span>Local SEO<small>Google Maps &amp; the Local Pack</small></span></a></li>
                         <li><a href="services/on-page-seo-services-kerala.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span>On-Page SEO<small>Content, titles &amp; internal links</small></span></a></li>
                         <li><a href="services/off-page-seo-services-kerala.html"><i class="bi bi-link-45deg" aria-hidden="true"></i><span>Off-Page SEO<small>Authority &amp; link building</small></span></a></li>
+                        <li><a href="services/aeo-geo-services-kerala.html"><i class="bi bi-stars" aria-hidden="true"></i><span>AEO &amp; GEO<small>AI Overviews, ChatGPT &amp; Perplexity</small></span></a></li>
                             <li><a href="./#services"><i class="bi bi-grid" aria-hidden="true"></i><span>All services<small>SEO, AEO, GEO &amp; consulting</small></span></a></li>
                         </ul>
                     </li>
@@ -169,7 +226,7 @@
                     <li><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
                 <div class="nav-cta">
-                    <a href="contact.html" class="button button--primary button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                    <a href="contact.html" class="button button--light button--sm">Let&rsquo;s Work Together <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
                 </div>
             </nav>
         </div>
@@ -217,7 +274,7 @@
                         <h2 id="story-title">Driven by data, inspired by growth</h2>
                         <p>I'm Antony Benny, an SEO Expert in Kerala based in <a href="seo-expert-in-thrissur.html">Thrissur</a>, specializing in helping businesses strengthen their search visibility, grow organic traffic, and generate qualified leads. I hold an MCA degree and bring hands-on experience across multiple SEO projects, having worked with national and international businesses across a range of industries, including through white-label SEO partnerships that have exposed me to diverse markets, industries, and business challenges. I'm also the Co-Founder &amp; SEO Lead of Bamboost LLP.</p>
                         <p>My approach to SEO is rooted in data, search intent, and technical precision, combined with creative content and competitive analysis. Instead of one-size-fits-all tactics, I design customized SEO strategies tailored to each business's industry, audience, and growth stage, ensuring sustainable results that align with evolving search engine algorithms.</p>
-                        <p>I collaborate with businesses that value transparency, ethical SEO practices, and measurable performance. My expertise spans technical SEO, on-page SEO, off-page SEO, and local SEO, with a growing focus on AI Search, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) as the search landscape continues to evolve. Whether it's strengthening local visibility in Kerala or competing in broader markets, my goal remains the same: to turn search engines into a consistent, reliable growth channel for your business.</p>
+                        <p>I collaborate with businesses that value transparency, ethical SEO practices, and measurable performance. My expertise spans technical SEO, on-page SEO, off-page SEO, and local SEO, with a growing focus on AI Search through <a href="services/aeo-geo-services-kerala.html">Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO)</a> as the search landscape continues to evolve. Whether it's strengthening local visibility in Kerala or competing in broader markets, my goal remains the same: to turn search engines into a consistent, reliable growth channel for your business.</p>
                         <ul class="chip-list" style="margin-top:1.75rem" aria-label="Areas of expertise">
                             <li class="chip">Technical SEO</li>
                             <li class="chip">On-Page SEO</li>
@@ -232,8 +289,28 @@
             </div>
         </section>
 
+        <!-- Journey -->
+        <section class="section section--soft" aria-labelledby="journey-title">
+            <div class="shell">
+                <div class="split split--top">
+                    <div class="reveal">
+                        <span class="eyebrow">How I got here</span>
+                        <h2 id="journey-title">I found SEO by trying to solve a client's problem</h2>
+                        <p>I didn't plan a career in SEO. I started by building websites. When my clients couldn't be found on Google, I decided to find out why.</p>
+                        <p>That technical start still shapes how I work today, whether the project is for an international brand or a local business that needs an <a href="seo-expert-in-thrissur.html">SEO expert in Thrissur</a>.</p>
+                    </div>
+                    <ol class="timeline reveal">
+                        <li><h3>2022: Learning to build websites</h3><p>After my BSc in Computer Science, I joined a six-month Python Django full-stack course at Synnefo Solutions in Kochi. Within two months I was taking on small freelance website projects.</p></li>
+                        <li><h3>The question that changed my direction</h3><p>Several clients told me the same thing: their website worked, but nobody could find it on Google. I started studying crawling, indexing, keywords and rankings to fix it.</p></li>
+                        <li><h3>2022 to 2024: Freelance and white-label SEO</h3><p>SEO became most of my work. I took on my own clients, handled SEO for other marketing agencies behind the scenes, and began my MCA in 2023.</p></li>
+                        <li><h3>2025: Co-founding Bamboost LLP</h3><p>After completing my MCA, I started <a href="https://bamboost.in/" target="_blank" rel="noopener">Bamboost LLP</a> with my co-founder. It works with Indian and international clients, including US-based businesses and agency partners.</p></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
         <!-- At a glance -->
-        <section class="section section--soft section--tight" aria-labelledby="glance-title">
+        <section class="section section--tight" aria-labelledby="glance-title">
             <div class="shell">
                 <h2 id="glance-title" class="visually-hidden">At a glance</h2>
                 <div class="grid grid-4 reveal-stagger">
@@ -388,7 +465,7 @@
                         <li><a href="services/local-seo-services-kerala.html">Local SEO</a></li>
                         <li><a href="services/on-page-seo-services-kerala.html">On-Page SEO</a></li>
                         <li><a href="services/off-page-seo-services-kerala.html">Off-Page SEO</a></li>
-                        <li><a href="blogs/geneative-engine-optimization.html">AEO &amp; GEO</a></li>
+                        <li><a href="services/aeo-geo-services-kerala.html">AEO &amp; GEO</a></li>
                     </ul>
                 </div>
                 <div>
@@ -397,7 +474,7 @@
                         <li><a href="mailto:antonybennyseo@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i> antonybennyseo@gmail.com</a></li>
                         <li><a href="tel:+918086374912"><i class="bi bi-telephone" aria-hidden="true"></i> +91 80863 74912</a></li>
                         <li><a href="https://wa.me/918086374912" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
-                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Thrissur%2C+Kerala" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
+                        <li><a href="https://www.google.com/maps?cid=9441526226750171891" target="_blank" rel="noopener"><i class="bi bi-geo-alt" aria-hidden="true"></i> Thrissur, Kerala, India</a></li>
                     </ul>
                 </div>
             </div>
@@ -408,6 +485,7 @@
                     <a href="terms-and-conditions.html">Terms of Service</a>
                 </nav>
             </div>
+            <div class="footer-wordmark" aria-hidden="true"></div>
         </div>
     </footer>
     <a class="wa-float" href="https://wa.me/918086374912" target="_blank" rel="noopener" aria-label="Chat with Antony Benny on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>

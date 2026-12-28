@@ -33,7 +33,7 @@
             var map = L.map(container, {
                 zoomControl: false,
                 attributionControl: false,
-                scrollWheelZoom: true,
+                scrollWheelZoom: false, // the wheel scrolls the page; zoom with the +/- buttons
                 minZoom: 6,
                 maxZoom: 14
             }).setView(config.fallbackCenter, config.fallbackZoom);
@@ -50,9 +50,9 @@
             var loading = container.querySelector('.map-loading');
 
             var defaultBoundaryStyle = {
-                color: '#2563eb',
+                color: '#9afd0d',
                 weight: 3,
-                fillColor: '#3b82f6',
+                fillColor: '#9afd0d',
                 fillOpacity: 0.06
             };
             var boundaryStyle = Object.assign({}, defaultBoundaryStyle, config.boundaryStyle || {});
@@ -69,9 +69,9 @@
                     if (config.highlight) {
                         L.circleMarker(config.highlight.coords, {
                             radius: 9,
-                            color: '#ffffff',
+                            color: '#111111',
                             weight: 2,
-                            fillColor: '#dc2626',
+                            fillColor: '#9afd0d',
                             fillOpacity: 1
                         })
                             .addTo(map)
