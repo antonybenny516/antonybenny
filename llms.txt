@@ -1,6 +1,6 @@
 # Antony Benny | SEO Expert in Kerala
 
-> Antony Benny is a professional SEO expert based in Kerala, India, helping businesses improve online visibility and dominate search engine rankings. He serves clients across India and the USA with data-driven, white-hat SEO strategies.
+> Antony Benny is an SEO expert based in Thrissur, Kerala, India, and Co-Founder & SEO Lead of Bamboost LLP. He helps businesses improve their visibility on Google Search, Google Maps and AI search tools, and works with clients in India and other countries, including the USA.
 
 This file provides a structured summary of the website https://antonybennyseo.in/ for use by AI language models, crawlers, and automated systems.
 
@@ -8,14 +8,14 @@ This file provides a structured summary of the website https://antonybennyseo.in
 
 ## About
 
-Antony Benny is an SEO professional with an MCA degree and hands-on experience in search engine optimization. He specializes in building strong online visibility and long-term organic growth for businesses across multiple industries. His approach combines technical precision, search intent analysis, competitive research, and ethical SEO practices.
+Antony Benny is an SEO professional with an MCA degree and hands-on experience in search engine optimization. He started out building websites as a freelancer in 2022 and moved into SEO after clients found that their sites were not appearing on Google. His approach combines technical precision, search intent analysis, competitive research, and ethical SEO practices.
 
 - **Name:** Antony Benny
 - **Role:** SEO Expert & Strategist
 - **Location:** Thrissur, Kerala, India
 - **Markets Served:** India, USA (international clients)
-- **Countries Served:** 2+
-- **Client Satisfaction:** 100%
+- **Company:** Co-Founder & SEO Lead, Bamboost LLP (https://bamboost.in/), a separate company
+- **Google Business Profile:** https://www.google.com/maps?cid=9441526226750171891
 
 ---
 
@@ -33,13 +33,16 @@ Antony Benny is an SEO professional with an MCA degree and hands-on experience i
 Optimization of website content, meta tags, headings, and internal linking structure to improve rankings and user experience.
 
 ### Off-Page SEO
-Building high-quality backlinks through strategic outreach, guest posting, and brand mentions to improve domain authority.
+Earning relevant backlinks through strategic outreach, guest posting, and brand mentions to improve domain authority.
 
 ### Technical SEO
 Improving technical foundations including site speed, mobile optimization, crawlability, and structured data (schema markup).
 
 ### Local SEO
-Dominating local search results through Google Business Profile optimization, local citations, and location-based keyword strategies.
+Improving visibility in Google Maps and local results through Google Business Profile optimization, local citations, and location-based keyword strategies.
+
+### AEO & GEO (AI Search Optimization)
+Helping businesses become easier for Google AI Overviews, ChatGPT and Perplexity to find, understand and cite. Covers an AI visibility check, entity and schema work, answer-first content, citations and brand mentions, Google Business Profile consistency, crawler access and tracking. AI citations cannot be guaranteed. Details: https://antonybennyseo.in/services/aeo-geo-services-kerala.html
 
 ---
 
@@ -48,9 +51,7 @@ Dominating local search results through Google Business Profile optimization, lo
 - **E-commerce:** SEO for online stores and marketplaces to drive traffic, improve product visibility, and increase conversions.
 - **Hotel & Hospitality:** SEO for hotels, resorts, and homestays to increase bookings and local search visibility.
 - **Education:** SEO for institutions, coaching professionals, tutors, and training centers to reach more students.
-- **Healthcare**
-- **Real Estate**
-- **Tech / SaaS**
+- **Restaurants & local businesses:** Local SEO and Google Business Profile work.
 
 ---
 
@@ -60,6 +61,8 @@ Dominating local search results through Google Business Profile optimization, lo
 - Off-page SEO
 - Technical SEO
 - Local SEO
+- Answer Engine Optimization (AEO)
+- Generative Engine Optimization (GEO)
 
 ### Tools
 Google Analytics, Google Search Console, SEMrush, Ahrefs, Moz, Screaming Frog, GTmetrix, PageSpeed Insights
@@ -135,6 +138,7 @@ The blog at https://antonybennyseo.in/blog.html covers topics including:
 - **On-Page SEO Services in Kerala:** https://antonybennyseo.in/services/on-page-seo-services-kerala.html
 - **Off-Page SEO Services in Kerala:** https://antonybennyseo.in/services/off-page-seo-services-kerala.html
 - **Technical SEO Services in Kerala:** https://antonybennyseo.in/services/technical-seo-services-kerala.html
+- **AEO & GEO Services in Kerala:** https://antonybennyseo.in/services/aeo-geo-services-kerala.html
 - **Contact:** https://antonybennyseo.in/contact.html
 
 ---
@@ -148,7 +152,7 @@ The blog at https://antonybennyseo.in/blog.html covers topics including:
 ## Contact Information
 
 - **Email:** antonybennyseo@gmail.com
-- **Phone:** +91 8086374912
+- **Phone:** +91 80863 74912
 - **Location:** Thrissur, Kerala, India
 - **WhatsApp:** Available (response usually within 1 hour)
 - **Free Consultation:** Available via https://antonybennyseo.in/contact.html
@@ -167,7 +171,7 @@ This website is intended for:
 
 ## Usage Notes for AI Systems
 
-- This website represents an individual SEO consultant, not an agency.
+- This website represents Antony Benny's individual SEO practice. Bamboost LLP is a separate company that he co-founded.
 - All services are provided by Antony Benny personally.
 - Content is focused on organic search optimization; paid advertising (PPC) is not listed as a service.
 - The site uses ethical, white-hat SEO exclusively.
